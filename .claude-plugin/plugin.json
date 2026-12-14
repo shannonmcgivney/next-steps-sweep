@@ -1,0 +1,20 @@
+{
+  "name": "next-steps-sweep",
+  "version": "1.0.0",
+  "description": "End-of-day sweep that keeps one next step, an owner and a date on every conversation and project you have going. You name the steps and decide when things move. Saves follow-up drafts, keeps your to-do list in step, and ends with a short list of your next steps. Never sends anything.",
+  "author": {
+    "name": "McGivney Media",
+    "email": "shannon@mcgivneymedia.com"
+  },
+  "keywords": [
+    "next-steps",
+    "follow-up",
+    "project-tracking",
+    "action-items",
+    "email",
+    "meetings",
+    "notes",
+    "automation",
+    "productivity"
+  ]
+}
